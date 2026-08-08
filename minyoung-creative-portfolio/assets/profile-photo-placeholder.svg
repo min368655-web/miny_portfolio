@@ -1,0 +1,20 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="110" y1="30" x2="780" y2="1170" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EDF3F6"/>
+      <stop offset="1" stop-color="#B9CBD5"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 390) rotate(90) scale(355)">
+      <stop stop-color="white" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <circle cx="450" cy="405" r="340" fill="url(#halo)"/>
+  <ellipse cx="450" cy="423" rx="147" ry="182" fill="#D5B9AA"/>
+  <path d="M297 421C297 251 355 185 453 185C566 185 613 276 602 430C570 353 533 314 452 304C381 296 337 343 297 421Z" fill="#263541"/>
+  <path d="M250 1200C251 896 319 724 450 724C581 724 649 896 650 1200H250Z" fill="#435B6C"/>
+  <path d="M356 664C382 697 412 716 450 716C488 716 518 697 544 664V801C514 835 485 850 450 850C415 850 386 835 356 801V664Z" fill="#D5B9AA"/>
+  <rect x="55" y="55" width="790" height="1090" rx="12" stroke="white" stroke-opacity="0.64" stroke-width="2"/>
+  <text x="450" y="1088" fill="#FFFFFF" fill-opacity="0.85" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" letter-spacing="5">REPLACE WITH YOUR PHOTO</text>
+</svg>
